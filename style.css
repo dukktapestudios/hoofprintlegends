@@ -125,6 +125,15 @@ button[aria-pressed="true"] { background: #fffaf0; }
   .lie-manowar { right: -2%; top: 48%; width: 40%; transform: rotate(7deg); }
   .lie-buce { left: 20%; top: 14%; width: 50%; }
 }
+/* Mobile hero fan fix: keep all 5 cards inside the screen,
+   clear of the top-right Donate button. Desktop (>=860px) unchanged. */
+@media (max-width: 859px) {
+  .hero { padding-top: 54px; }
+  .hero-stage {
+    width: min(312px, calc(100vw - 72px));
+    overflow: visible;
+  }
+}
 .hero-card img {
   position: relative;
   z-index: 0;
