@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoofprint Legends | Dukktape Studios</title>
+<meta name="description" content="220 cards. History, racing, and breeds.">
+<link rel="stylesheet" href="style.css?v=20261210b">
+<script src="https://cdn.counter.dev/script.js" data-id="ba47e44e-2532-4c58-8d46-6d2b653d6d81" data-utcoffset="-6"></script>
+</head>
+<body>
+<a class="hc-donate" href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=dukktapestudios%40gmail.com&amp;item_name=Dukktape%20Studios&amp;currency_code=USD">Donate</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-stage">
+      <div class="hero-scatter" aria-hidden="true">
+        <div class="hero-lie lie-nelson">
+          <div class="card-scale printed-hero"><img src="printed/nelson.jpg?v=20261210b" alt="" width="747" height="1041"></div>
+        </div>
+        <div class="hero-lie lie-incitatus">
+          <div class="card-scale printed-hero"><img src="printed/incitatus.jpg?v=20261210b" alt="" width="747" height="1041"></div>
+        </div>
+        <div class="hero-lie lie-arab hero-desk">
+          <div class="card-scale printed-hero"><img src="printed/id-arabian.jpg?v=20261210b" alt="" width="747" height="1041"></div>
+        </div>
+        <div class="hero-lie lie-copenhagen hero-desk">
+          <div class="card-scale printed-hero"><img src="printed/copenhagen.jpg?v=20261210b" alt="" width="747" height="1041"></div>
+        </div>
+        <div class="hero-lie lie-manowar hero-desk">
+          <div class="card-scale printed-hero"><img src="printed/man-o-war.jpg?v=20261210b" alt="" width="747" height="1041"></div>
+        </div>
+      </div>
+      <div class="hero-lie lie-buce hero-card">
+        <img src="chase/001_bucephalus.jpg?v=20261210b" width="747" height="1041" alt="Bucephalus, a full-art Legendary card">
+      </div>
+    </div>
+    <div class="hero-copy">
+      <h1>Hoofprint Legends</h1>
+      <p class="tagline">Collect history’s greatest horses.</p>
+      <p class="hero-sub">220 cards · Common, Uncommon, Rare, Legendary &amp; Full Art</p>
+      <p class="hero-browse"><button type="button" id="browse-cards" class="browse-toggle" aria-expanded="false" aria-controls="catalog">Browse the cards ↓</button></p>
+      <p class="shop-cta"><a class="coming-soon" href="shop.html">Buy — Coming Soon</a></p>
+    </div>
+  </div>
+</header>
+<p class="note">Each note is a short documented fact. All 220 cards use original art (AI-assisted).</p>
+<div id="catalog" class="catalog">
+<div class="catalog-clip">
+<div class="filters set-switch" role="group" aria-label="Which cards to show">
+  <button type="button" data-set="base" aria-pressed="true">Base Set</button>
+  <button type="button" data-set="chase" aria-pressed="false">Full Art Cards</button>
+</div>
+<div class="controls">
+  <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="filter-panel">
+    Search &amp; Filters <span class="filters-arrow" aria-hidden="true">▼</span>
+  </button>
+  <div id="filter-panel" class="filter-panel" hidden>
+  <label class="search">Search
+    <input type="search" id="q" placeholder="Name or fact" autocomplete="off">
+  </label>
+  <div class="filters" role="group" aria-label="Category">
+    <button type="button" data-cat="all" aria-pressed="true">All</button>
+    <button type="button" data-cat="History">History</button>
+    <button type="button" data-cat="Racing">Racing</button>
+    <button type="button" data-cat="Breed">Breed</button>
+    <button type="button" data-cat="Personal">Personal</button>
+    <button type="button" data-cat="Colors & Breeds">Colors &amp; Breeds</button>
+  </div>
+  <div class="filters" role="group" aria-label="Rarity">
+    <button type="button" data-rarity="all" aria-pressed="true">Any rarity</button>
+    <button type="button" data-rarity="Common">Common</button>
+    <button type="button" data-rarity="Uncommon">Uncommon</button>
+    <button type="button" data-rarity="Rare">Rare</button>
+    <button type="button" data-rarity="Legendary">Legendary</button>
+    <button type="button" data-rarity="Chase">Full Art</button>
+  </div>
+  <div class="filters" role="group" aria-label="Tier">
+    <button type="button" data-tier="base" aria-pressed="true">Base</button>
+  </div>
+  </div>
+</div>
+<section class="legend" aria-labelledby="tier-legend">
+  <h2 id="tier-legend">Rarity tiers</h2>
+  <ul>
+    <li><b>Base.</b> Cream card.</li>
+    <li><b>Full Art.</b> Legendary full-art card.</li>
+  </ul>
+</section>
+<div id="chase-intro" class="chase-intro" hidden>
+  <h2>Full Art Cards — Legendary</h2>
+  <p>15 full-art Legendary cards.</p>
+</div>
+<div class="grid" id="grid"></div>
+<p id="empty" class="empty" hidden>No cards match.</p>
+</div>
+</div>
+<section class="boosters" aria-labelledby="boosters-heading">
+  <h2 id="boosters-heading">Booster Packs &amp; Booster Box</h2>
+  <div class="product-grid">
+    <figure class="product">
+      <button type="button" class="product-open">
+        <img src="card_back.png" width="750" height="1050" alt="Hoofprint Legends card back">
+      </button>
+      <figcaption>Card Back</figcaption>
+    </figure>
+    <figure class="product">
+      <button type="button" class="product-open">
+        <img src="packs/pack-black.jpg" width="750" height="1000" alt="Hoofprint Legends booster pack with a black horse">
+      </button>
+      <figcaption>Black Horse</figcaption>
+    </figure>
+    <figure class="product">
+      <button type="button" class="product-open">
+        <img src="packs/pack-palomino.jpg" width="750" height="1000" alt="Hoofprint Legends booster pack with a palomino horse">
+      </button>
+      <figcaption>Palomino</figcaption>
+    </figure>
+    <figure class="product">
+      <button type="button" class="product-open">
+        <img src="packs/pack-chestnut.jpg" width="750" height="1000" alt="Hoofprint Legends booster pack with a chestnut horse">
+      </button>
+      <figcaption>Chestnut</figcaption>
+    </figure>
+    <figure class="product">
+      <button type="button" class="product-open">
+        <img src="packs/booster-box.jpg?v=2026110213" width="1024" height="1024" alt="Hoofprint Legends booster box">
+      </button>
+      <figcaption>Booster Box · Coming Soon</figcaption>
+    </figure>
+  </div>
+  <div class="odds-block">
+    <p class="pack-note">Hoofprint Legends booster packs contain 10 cards, including 1 rare slot: 85% Rare, 12% Legendary, 3% Full Art. Set: 100 Common, 57 Uncommon, 33 Rare, 15 Legendary and 15 Full Art (220 cards).</p>
+  </div>
+  <p class="shop-cta"><a class="coming-soon" href="shop.html">Coming Soon</a></p>
+  <div class="bg-card wash-back" aria-hidden="true"><img src="photos/eclipse.jpg?v=2026110102" alt="" width="750" height="1050"></div>
+  <div class="bg-card wash-back-2 wide-only" aria-hidden="true"><img src="photos/copenhagen.jpg?v=2026110102" alt="" width="750" height="1050"></div>
+  <div class="bg-card wash-pack wide-only" aria-hidden="true"><img src="photos/marengo.jpg?v=2026110102" alt="" width="750" height="1050"></div>
+  <div class="bg-card wash-buy wide-only" aria-hidden="true"><img src="photos/frankel.jpg?v=2026110102" alt="" width="750" height="1050"></div>
+</section>
+<dialog id="zoom">
+  <button type="button" id="zoom-close" class="close">Close</button>
+  <div id="zoom-body"></div>
+</dialog>
+<section class="roadmap" aria-labelledby="roadmap-heading">
+  <div class="bg-card wash-road wide-only" aria-hidden="true"><img src="photos/winx.jpg?v=2026110102" alt="" width="750" height="1050"></div>
+  <div class="bg-card wash-road-r wide-only" aria-hidden="true"><img src="photos/red-rum.jpg?v=2026110102" alt="" width="750" height="1050"></div>
+  <h2 id="roadmap-heading">Hoofprint Legends Roadmap</h2>
+  <p class="roadmap-note">Always subject to change.</p>
+  <ol class="roadmap-list">
+    <li class="roadmap-item is-current">
+      <h3>Set 1: Hoofprint Legends <span class="roadmap-pill roadmap-pill-now">Now</span></h3>
+      <p>220 cards of history's greatest horses, from Bucephalus to Secretariat: 205 base cards (Common, Uncommon, Rare, Legendary) plus 15 full-art Legendary cards.</p>
+    </li>
+    <li class="roadmap-item is-next">
+      <h3>Set 2: Champions of the Arena <span class="roadmap-pill roadmap-pill-next">Coming Next</span></h3>
+      <p>About 100 cards of the stars of cutting, reining, barrel racing, dressage, show jumping, eventing and polo.</p>
+    </li>
+    <li class="roadmap-item">
+      <h3>Set 3: Breeds of the World</h3>
+      <p>About 120 cards, one for every breed from the Arabian to the Clydesdale. Find your horse's breed.</p>
+    </li>
+    <li class="roadmap-item">
+      <h3>Set 4: Myths &amp; Legends</h3>
+      <p>About 60 cards of Pegasus, unicorns, Sleipnir, kelpies and the horses of folklore.</p>
+    </li>
+  </ol>
+  <p class="roadmap-close">Always galloping forward: new full-art cards with every set, and more surprises on the trail.</p>
+</section>
+<section id="feedback" class="site-feedback">
+  <h2>Feedback &amp; Suggestions</h2>
+  <p>What should I fix, add, or leave alone?</p>
+  <div id="feedback-box"><script src="https://giscus.app/client.js" data-repo="dukktapestudios/dukktapestudios.github.io" data-repo-id="R_kgDOVcgvLw" data-category="General" data-category-id="DIC_kwDOVcgvL84DKFnn" data-mapping="pathname" data-strict="0" data-reactions-enabled="0" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></div>
+</section>
+<footer>
+  <a href="https://dukktapestudios.github.io/">← Dukktape Studios</a>
+  <span class="footer-credit">Original art by Dukktape Studios (AI-assisted).</span>
+  <span class="footer-copy">© 2026 Dukktape Studios</span>
+  <div class="bg-card wash-foot" aria-hidden="true"><img src="photos/arkle.jpg?v=2026110102" alt="" width="750" height="1050"></div>
+</footer>
+<script src="data.js?v=20261210"></script>
+<script src="app.js?v=20261210b"></script>
+<script data-goatcounter="https://dukktape.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
