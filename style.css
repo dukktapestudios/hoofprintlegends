@@ -307,6 +307,24 @@ button[aria-pressed="true"] { background: #fffaf0; }
   .hero .coming-soon { width: auto; }
   .browse-toggle { width: min(100%, 360px); }
 }
+/* Desktop hero fan fix: .hero-stage had overflow:hidden, which cut off the
+   rotated cards at the top, left and bottom. Let them show, scale the fan
+   to 90% and nudge it slightly right, and add a little hero padding, so
+   every card corner sits inside the hero with breathing room.
+   Mobile (<860px) rules above are untouched. */
+@media (min-width: 860px) {
+  .hero { padding: 34px 0 44px; }
+  .hero-stage {
+    overflow: visible;
+    height: 484px;
+  }
+  /* Shrink the whole fan a little around its own center so the rotated
+     corners stay inside the hero and clear of the screen edge. */
+  .hero-scatter,
+  .lie-buce { transform-origin: center; }
+  .hero-scatter { transform: translate(2%, 0) scale(.9); }
+  .lie-buce { transform: translate(4.3%, 0) scale(.9) rotate(-5deg); }
+}
 @media (prefers-reduced-motion: reduce) {
   .hero-card::after { animation: none; opacity: .45; }
 }
